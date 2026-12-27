@@ -1,0 +1,72 @@
+/* ============================================================================
+   DESIGN TOKENS — Tạ Phương Anh: L'Édition 2026
+   Sampled directly from real CTU graduation photography (no neon/AI-slop).
+   ============================================================================ */
+
+:root {
+  /* Daylight Monograph Palette */
+  --ivory: #f6f1ea;
+  --ivory-rgb: 246, 241, 234;
+  --linen: #ede5da;
+  --paper: #fbf8f3;
+  --stone: #dcd2c4;
+
+  /* Ink & Typography */
+  --ink: #181517;
+  --ink-rgb: 24, 21, 23;
+  --ink-soft: #3a3335;
+  --ink-muted: #62585a;
+
+  /* Academic Regalia Accents */
+  --crimson: #7e1929;
+  --crimson-rgb: 126, 25, 41;
+  --crimson-deep: #5b101d;
+  --gold: #c4973b;
+  --gold-rgb: 196, 151, 59;
+  --gold-soft: #d9b86c;
+
+  /* Obsidian Finale Palette */
+  --obsidian: #141214;
+  --obsidian-soft: #1e1a1d;
+  --ivory-muted: rgba(246, 241, 234, 0.72);
+  --ivory-faint: rgba(246, 241, 234, 0.45);
+
+  /* Architectural Hairlines */
+  --hairline: rgba(24, 21, 23, 0.14);
+  --hairline-strong: rgba(24, 21, 23, 0.28);
+  --hairline-dark: rgba(246, 241, 234, 0.16);
+  --hairline-dark-strong: rgba(246, 241, 234, 0.34);
+
+  /* Font Stacks */
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Be Vietnam Pro', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Fluid Type Scale */
+  --text-xs: clamp(0.66rem, 0.62rem + 0.15vw, 0.74rem);
+  --text-sm: clamp(0.82rem, 0.78rem + 0.18vw, 0.92rem);
+  --text-base: clamp(0.95rem, 0.91rem + 0.2vw, 1.06rem);
+  --text-lg: clamp(1.15rem, 1.05rem + 0.42vw, 1.42rem);
+  --text-xl: clamp(1.5rem, 1.2rem + 1.1vw, 2.35rem);
+  --text-2xl: clamp(2.1rem, 1.45rem + 2.4vw, 3.8rem);
+  --text-display: clamp(3.3rem, 1.5rem + 6.8vw, 7.6rem);
+  --text-monumental: clamp(4.2rem, 0.8rem + 12.2vw, 13.8rem);
+
+  /* Layout Rhythm */
+  --gutter: clamp(1.25rem, 3.2vw, 3.5rem);
+  --section-pad: clamp(5rem, 10vw, 9.5rem);
+  --max-w: 1440px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-silk: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Z-Layers — ambient sits above opaque sections, below header & lightbox */
+  --z-lookbook-gl: 15;
+  --z-content: 10;
+  --z-ambient: 55;
+  --z-header: 60;
+  --z-grain: 80;
+  --z-lightbox: 120;
+  --z-preloader: 200;
+}

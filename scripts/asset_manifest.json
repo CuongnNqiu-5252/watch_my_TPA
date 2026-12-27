@@ -1,0 +1,203 @@
+{
+  "cutouts": [
+    {
+      "name": "hero-regalia-cutout.png",
+      "source": "edited/DSC08137.png",
+      "width": 1200,
+      "height": 1800,
+      "kb": 1318.6,
+      "model": "birefnet-general"
+    },
+    {
+      "name": "diploma-cutout.png",
+      "source": "edited/DSC07912.png",
+      "width": 1066,
+      "height": 1600,
+      "kb": 1309.8,
+      "model": "birefnet-general"
+    },
+    {
+      "name": "flying-stole-cutout.png",
+      "source": "edited/DSC08885.jpg",
+      "width": 1800,
+      "height": 1200,
+      "kb": 1046.6,
+      "model": "birefnet-general"
+    },
+    {
+      "name": "flying-stole-2-cutout.png",
+      "source": "edited/DSC08899.jpg",
+      "width": 1800,
+      "height": 1200,
+      "kb": 1160.7,
+      "model": "birefnet-general"
+    },
+    {
+      "name": "satin-turn-cutout.png",
+      "source": "edited/DSC07871.png",
+      "width": 1067,
+      "height": 1600,
+      "kb": 1108.0,
+      "model": "birefnet-general"
+    },
+    {
+      "name": "sunlit-cutout.png",
+      "source": "edited/DSC07887.png",
+      "width": 1067,
+      "height": 1600,
+      "kb": 1188.2,
+      "model": "birefnet-general"
+    }
+  ],
+  "bg_plates": [
+    {
+      "name": "diploma-bg-clean.webp",
+      "source": "edited/DSC07912.png",
+      "width": 1066,
+      "height": 1600,
+      "kb": 16.8
+    },
+    {
+      "name": "flying-stole-bg-clean.webp",
+      "source": "edited/DSC08885.jpg",
+      "width": 1800,
+      "height": 1200,
+      "kb": 15.3
+    },
+    {
+      "name": "flying-stole-2-bg-clean.webp",
+      "source": "edited/DSC08899.jpg",
+      "width": 1800,
+      "height": 1200,
+      "kb": 13.6
+    },
+    {
+      "name": "satin-turn-bg-clean.webp",
+      "source": "edited/DSC07871.png",
+      "width": 1067,
+      "height": 1600,
+      "kb": 29.2
+    }
+  ],
+  "photos": [
+    {
+      "name": "01-hero-regalia.webp",
+      "source": "edited/DSC08137.png",
+      "width": 1067,
+      "height": 1600,
+      "kb": 131.9
+    },
+    {
+      "name": "02-sunlit-sky.webp",
+      "source": "edited/DSC07887.png",
+      "width": 1067,
+      "height": 1600,
+      "kb": 171.8
+    },
+    {
+      "name": "03-playful-portrait.webp",
+      "source": "edited/DSC07868.png",
+      "width": 1067,
+      "height": 1600,
+      "kb": 133.9
+    },
+    {
+      "name": "04-satin-architecture.webp",
+      "source": "edited/DSC07871.png",
+      "width": 1067,
+      "height": 1600,
+      "kb": 120.1
+    },
+    {
+      "name": "05-campus-facade.webp",
+      "source": "edited/DSC07892.png",
+      "width": 1067,
+      "height": 1600,
+      "kb": 101.7
+    },
+    {
+      "name": "06-red-diploma.webp",
+      "source": "edited/DSC07912.png",
+      "width": 1066,
+      "height": 1600,
+      "kb": 134.0
+    },
+    {
+      "name": "07-gown-closeup.webp",
+      "source": "edited/DSC07920.png",
+      "width": 1067,
+      "height": 1600,
+      "kb": 137.1
+    },
+    {
+      "name": "08-ctu-admin-walk.webp",
+      "source": "DSC08013.JPG",
+      "width": 1920,
+      "height": 1280,
+      "kb": 283.1
+    },
+    {
+      "name": "09-tree-avenue.webp",
+      "source": "edited/DSC08076.png",
+      "width": 1920,
+      "height": 1280,
+      "kb": 251.1
+    },
+    {
+      "name": "10-stone-colonnade.webp",
+      "source": "edited/DSC08160.png",
+      "width": 1920,
+      "height": 1280,
+      "kb": 155.7
+    },
+    {
+      "name": "11-stone-ledge.webp",
+      "source": "edited/DSC08162.jpg",
+      "width": 1067,
+      "height": 1600,
+      "kb": 147.2
+    },
+    {
+      "name": "12-soap-bubbles.webp",
+      "source": "edited/DSC08362.jpg",
+      "width": 1920,
+      "height": 1280,
+      "kb": 146.4
+    },
+    {
+      "name": "13-flying-stole-1.webp",
+      "source": "edited/DSC08885.jpg",
+      "width": 1920,
+      "height": 1280,
+      "kb": 120.9
+    },
+    {
+      "name": "14-flying-stole-2.webp",
+      "source": "edited/DSC08899.jpg",
+      "width": 1920,
+      "height": 1280,
+      "kb": 126.3
+    },
+    {
+      "name": "15-white-terrace.webp",
+      "source": "edited/DSC08910.jpg",
+      "width": 1067,
+      "height": 1600,
+      "kb": 106.2
+    },
+    {
+      "name": "16-rain-cap-finale.webp",
+      "source": "edited/DSC09062.jpg",
+      "width": 1067,
+      "height": 1600,
+      "kb": 322.3
+    },
+    {
+      "name": "17-closing-smile.webp",
+      "source": "DSC09097.JPG",
+      "width": 1920,
+      "height": 1280,
+      "kb": 171.4
+    }
+  ]
+}
