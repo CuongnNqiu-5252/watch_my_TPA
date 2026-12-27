@@ -11,7 +11,7 @@ const NAV_LINKS = [
   { href: '#story', label: 'Hành trình' },
   { href: '#stole', label: 'Dải băng' },
   { href: '#gallery', label: 'Bộ ảnh' },
-  { href: '#wishes', label: 'Lưu bút' },
+  { href: '#finale', label: 'Chúc mừng' },
 ];
 
 export function EditorialHeader({ isDarkSection, onNavigate }: EditorialHeaderProps) {

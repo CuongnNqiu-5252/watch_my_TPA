@@ -9,7 +9,7 @@ export function EditorialFooter({ onBackToTop }: EditorialFooterProps) {
   return (
     <footer className="editorial-footer">
       <div className="container">
-        <div className="hairline-rule" />
+        <div className="hairline-rule hairline-rule--dark" />
 
         <div className="footer-row">
           <p className="font-mono footer-single-meta">

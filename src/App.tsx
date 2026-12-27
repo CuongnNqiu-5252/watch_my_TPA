@@ -12,7 +12,6 @@ import { StoryDepthAct } from './components/StoryDepthAct';
 import { FlyingStoleAct } from './components/FlyingStoleAct';
 import { HorizontalLookbookAct } from './components/HorizontalLookbookAct';
 import { ObsidianFinaleAct } from './components/ObsidianFinaleAct';
-import { WishesGuestbookAct } from './components/WishesGuestbookAct';
 import { EditorialFooter } from './components/EditorialFooter';
 import { LightboxModal } from './components/LightboxModal';
 
@@ -91,8 +90,6 @@ export default function App() {
           onCelebrationBurst={handleCelebrationBurst}
           onDarkChange={handleDarkChange}
         />
-
-        <WishesGuestbookAct onCelebrationBurst={handleCelebrationBurst} />
 
         <EditorialFooter onBackToTop={() => scrollTo(0)} />
       </main>

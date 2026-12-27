@@ -1168,193 +1168,6 @@
 }
 
 /* --------------------------------------------------------------------------
-   ACT VI — STATIONERY GUESTBOOK (WISHES)
-   -------------------------------------------------------------------------- */
-.wishes-act {
-  position: relative;
-  background: var(--ivory);
-  padding: var(--section-pad) 0;
-}
-
-.wishes-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
-  gap: clamp(2.5rem, 6vw, 5.5rem);
-  padding-top: clamp(2.5rem, 5vw, 4.5rem);
-  align-items: start;
-}
-
-.wishes-heading {
-  font-size: var(--text-2xl);
-  font-weight: 400;
-  line-height: 1.12;
-  margin-top: 0.9rem;
-  margin-bottom: 1.8rem;
-}
-
-.wishes-heading em {
-  font-style: italic;
-  color: var(--crimson);
-}
-
-.wishes-form {
-  display: flex;
-  flex-direction: column;
-  gap: 1.4rem;
-  padding: 1.8rem;
-  background: var(--paper);
-  border: 1px solid var(--hairline);
-}
-
-.form-field {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-}
-
-.form-label {
-  font-size: 0.66rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--ink-muted);
-}
-
-.form-input,
-.form-textarea {
-  width: 100%;
-  border-bottom: 1px solid var(--hairline-strong);
-  padding: 0.65rem 0.1rem;
-  font-size: var(--text-sm);
-  color: var(--ink);
-  background: transparent;
-  transition: border-color 0.3s ease;
-}
-
-.form-textarea {
-  border: 1px solid var(--hairline);
-  padding: 0.75rem 0.85rem;
-  resize: vertical;
-  line-height: 1.6;
-}
-
-.form-input:focus,
-.form-textarea:focus {
-  outline: none;
-  border-color: var(--crimson);
-}
-
-.relation-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  border-top: 1px solid var(--hairline);
-  border-left: 1px solid var(--hairline);
-}
-
-.relation-tag {
-  padding: 0.62rem 0.8rem;
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--ink-muted);
-  border-right: 1px solid var(--hairline);
-  border-bottom: 1px solid var(--hairline);
-  background: transparent;
-  transition:
-    background-color 0.3s var(--ease-editorial),
-    color 0.3s var(--ease-editorial);
-}
-
-.relation-tag.is-active {
-  background: var(--ink);
-  color: var(--ivory);
-}
-
-.relation-tag:hover:not(.is-active) {
-  background: rgba(var(--crimson-rgb), 0.06);
-  color: var(--ink);
-}
-
-.form-submit-row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 1rem;
-  margin-top: 0.3rem;
-}
-
-.form-success {
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
-  color: var(--crimson);
-}
-
-.wishes-list-head {
-  display: flex;
-  justify-content: flex-start;
-  align-items: center;
-  font-size: 0.65rem;
-  letter-spacing: 0.14em;
-  color: var(--ink-muted);
-  padding-bottom: 0.9rem;
-  border-bottom: 1px solid var(--hairline);
-  margin-bottom: 1.25rem;
-}
-
-.wishes-cards {
-  display: flex;
-  flex-direction: column;
-  gap: 1.15rem;
-}
-
-.wish-card {
-  padding: 1.55rem 1.75rem;
-  background: var(--paper);
-  border: 1px solid var(--hairline);
-  transition: border-color 0.35s ease;
-}
-
-.wish-card:hover {
-  border-color: var(--hairline-strong);
-}
-
-.wish-card-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 0.8rem;
-  margin-bottom: 0.8rem;
-}
-
-.wish-card-tag {
-  font-size: 0.64rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--crimson);
-}
-
-.wish-card-date {
-  font-size: 0.64rem;
-  letter-spacing: 0.1em;
-  color: var(--ink-muted);
-}
-
-.wish-card-msg {
-  font-size: clamp(1.22rem, 1.55vw, 1.46rem);
-  font-style: italic;
-  line-height: 1.45;
-  color: var(--ink);
-  margin-bottom: 0.9rem;
-}
-
-.wish-card-author {
-  font-size: 0.7rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--ink-muted);
-}
-
-/* --------------------------------------------------------------------------
    LIGHTBOX MODAL
    -------------------------------------------------------------------------- */
 .lightbox-overlay {
@@ -1471,10 +1284,11 @@
 }
 
 /* --------------------------------------------------------------------------
-   FOOTER (Single Clean Row)
+   FOOTER (Unified Obsidian Velvet Row)
    -------------------------------------------------------------------------- */
 .editorial-footer {
-  background: var(--ivory);
+  background: var(--obsidian);
+  color: var(--ivory);
   padding: 0 0 2.6rem;
 }
 
@@ -1491,7 +1305,7 @@
   font-size: 0.7rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--ink-muted);
+  color: var(--ivory-muted);
 }
 
 .footer-top-btn {
@@ -1501,14 +1315,14 @@
   font-size: 0.68rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--ink);
+  color: var(--ivory);
 }
 
 .footer-top-circle {
   width: 2.3rem;
   height: 2.3rem;
   border-radius: 50%;
-  border: 1px solid var(--hairline-strong);
+  border: 1px solid var(--hairline-dark-strong);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -1519,9 +1333,9 @@
 }
 
 .footer-top-btn:hover .footer-top-circle {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: var(--ivory);
+  background: var(--ivory);
+  border-color: var(--ivory);
+  color: var(--obsidian);
 }
 
 /* --------------------------------------------------------------------------
@@ -1529,8 +1343,7 @@
    -------------------------------------------------------------------------- */
 @media (max-width: 1024px) {
   .story-grid,
-  .finale-grid,
-  .wishes-grid {
+  .finale-grid {
     grid-template-columns: 1fr;
   }
 

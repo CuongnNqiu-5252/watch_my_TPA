@@ -17,7 +17,6 @@ const CHAPTERS = [
   { href: '#stole', label: 'Dải băng' },
   { href: '#gallery', label: 'Bộ ảnh' },
   { href: '#finale', label: 'Chúc mừng' },
-  { href: '#wishes', label: 'Lưu bút' },
 ] as const;
 
 export function ScrollSpine({ isDarkSection, scrollRef, onNavigate }: ScrollSpineProps) {

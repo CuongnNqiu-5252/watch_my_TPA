@@ -33,14 +33,6 @@ export interface DepthScene {
   aspect: number; // width / height
 }
 
-export interface WishEntry {
-  id: string;
-  name: string;
-  relation: string;
-  message: string;
-  date: string;
-}
-
 export const SUBJECT_INFO = {
   fullName: 'Tạ Phương Anh',
   shortName: 'Phương Anh',
@@ -241,40 +233,3 @@ export const FINALE_ASSETS = {
   rainPhoto: assetUrl('assets/photos/16-rain-cap-finale.webp'),
   closingSmile: assetUrl('assets/photos/17-closing-smile.webp'),
 };
-
-export const INITIAL_WISHES: WishEntry[] = [
-  {
-    id: 'w-1',
-    name: 'Gia đình nhỏ',
-    relation: 'Gia đình',
-    message:
-      'Chúc mừng con khép lại bốn năm đại học thật tự hào. Mong con luôn rạng rỡ và vững vàng trên chặng đường mới.',
-    date: 'Tháng 12, 2026',
-  },
-  {
-    id: 'w-2',
-    name: 'Hội bạn thân K48',
-    relation: 'Bạn học CTU',
-    message:
-      'Cảm ơn Phương Anh đã luôn là nguồn năng lượng ấm áp của cả nhóm suốt bốn năm ở Cần Thơ. Chúc bạn bay thật cao!',
-    date: 'Tháng 12, 2026',
-  },
-  {
-    id: 'w-3',
-    name: 'CLB Quản trị Kinh doanh',
-    relation: 'Đồng đội',
-    message:
-      'Chúc Tân Cử nhân Quản trị Kinh doanh luôn bản lĩnh, giữ trọn đam mê và gặt hái thật nhiều thành công rực rỡ.',
-    date: 'Tháng 12, 2026',
-  },
-  {
-    id: 'w-4',
-    name: 'Một người luôn dõi theo',
-    relation: 'Người thương',
-    message:
-      'Mưa chiều Cần Thơ làm khoảnh khắc tung mũ thêm trọn vẹn. Mong hành trình mới của bạn luôn dịu dàng và an yên.',
-    date: 'Tháng 12, 2026',
-  },
-];
-
-export const RELATION_OPTIONS = ['Gia đình', 'Bạn học CTU', 'Đồng đội', 'Người thương'] as const;

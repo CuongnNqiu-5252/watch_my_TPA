@@ -42,10 +42,9 @@ export function ObsidianFinaleAct({
     const trigger = ScrollTrigger.create({
       trigger: section,
       start: 'top 64px',
-      end: 'bottom 64px',
+      end: 'max',
       onEnter: () => onDarkChange(true),
       onEnterBack: () => onDarkChange(true),
-      onLeave: () => onDarkChange(false),
       onLeaveBack: () => onDarkChange(false),
     });
 
